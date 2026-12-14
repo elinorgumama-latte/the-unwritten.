@@ -1,0 +1,153 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #100607;
+    color: #E5D6CE;
+    font-family: Georgia, serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    border-bottom: 1px solid #45121D;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #E5D6CE;
+}
+
+nav a {
+    color: #E5D6CE;
+    text-decoration: none;
+    margin-left: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #C34A55;
+}
+
+/* HOMEPAGE */
+main {
+    min-height: 85vh;
+    padding: 130px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.eyebrow {
+    color: #C34A55;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+main h1 {
+    font-size: clamp(42px, 8vw, 95px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin-bottom: 30px;
+}
+
+main h1 span {
+    color: #A52A40;
+    font-style: italic;
+}
+
+.description {
+    max-width: 550px;
+    color: #C6B5B0;
+    font-family: Arial, sans-serif;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.button {
+    background-color: #641224;
+    color: white;
+    padding: 16px 25px;
+    width: fit-content;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.button:hover {
+    background-color: #A52A40;
+}
+
+/* CONTENT SECTIONS */
+section {
+    padding: 100px 12%;
+    border-top: 1px solid #45121D;
+}
+
+section h2 {
+    font-size: clamp(30px, 5vw, 55px);
+    margin-bottom: 25px;
+}
+
+section p:not(.eyebrow) {
+    color: #C6B5B0;
+    font-family: Arial, sans-serif;
+    line-height: 1.9;
+    max-width: 650px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #2A090F;
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #D9A5A9;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE DESIGN */
+@media (max-width: 600px) {
+    header {
+        padding: 22px 5%;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 9px;
+    }
+
+    main {
+        padding: 90px 7%;
+    }
+
+    section {
+        padding: 75px 7%;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
